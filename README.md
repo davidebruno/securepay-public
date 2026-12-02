@@ -74,3 +74,7 @@ flowchart LR
 ## Known gaps
 
 No ELK stack (logs are ECS JSON, ready to ship). `/actuator/prometheus` is unauthenticated, which is only acceptable behind a private network. No audience validation on tokens. No rate limiting. No contract tests between the two services. No end-to-end browser tests.
+
+## Demo
+
+<video src="securepay-demo.mp4" controls width="700"></video>
