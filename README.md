@@ -77,4 +77,5 @@ No ELK stack (logs are ECS JSON, ready to ship). `/actuator/prometheus` is unaut
 
 ## Demo
 
-<video src="securepay-demo.mp4" controls width="700"></video>
+https://github.com/user-attachments/assets/86407bdb-0651-400f-9eec-d967e0c662b8
+
